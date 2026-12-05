@@ -27,8 +27,8 @@
 
 Юридично це ліцензія [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.uk), її повний текст лежить у файлі [LICENSE](LICENSE). Ті самі умови на сайті: https://nakoua.github.io/grey-zone/terms/
 
-Під ліцензію не підпадають фотографія Сергія Деркача і логотипи організацій у мапі «Орбіта заступника міністра». Вони належать їхнім власникам, звідки їх узято, підписано під мапою.
+Під ліцензію не підпадають фотографія заступника міністра Сергія Деркача і логотипи організацій у мапі «Орбіта заступника міністра». Вони належать їхнім власникам, звідки їх узято, підписано під мапою.
 
 ## In English
 
-Materials accompanying «Сірі зони влади» («Grey Zones of Power»), a Ukrainian investigative series on how consultants and contractors for Ukrainian ministries are selected with international aid money, where exactly the rules fall silent, and why · November 2026. The graphics with their data, the article texts, the covers and the texts of this repository are licensed CC BY 4.0: reuse is free with credit to the series and a link to the Galka article. The photograph of Serhii Derkach and the organisation logos in the deputy minister orbit map are excluded and belong to their owners (sources are credited below the map).
+Materials accompanying «Сірі зони влади» («Grey Zones of Power»), a Ukrainian investigative series on how consultants and contractors for Ukrainian ministries are selected with international aid money, where exactly the rules fall silent, and why · November 2026. The graphics with their data, the article texts, the covers and the texts of this repository are licensed CC BY 4.0: reuse is free with credit to the series and a link to the Galka article. The photograph of Deputy Minister Serhiy Derkach and the organisation logos in the deputy minister orbit map are excluded and belong to their owners (sources are credited below the map).
