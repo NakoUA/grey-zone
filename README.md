@@ -1,6 +1,6 @@
 # Сірі зони влади
 
-Інтерактивні графіки до серії «Сірі зони влади». Серія розслідувань про те, як за гроші міжнародної допомоги українським міністерствам відбирають консультантів і виконавців, де саме мовчать правила і чому · листопад 2026
+Матеріали до серії «Сірі зони влади» · Розслідування про те, як за гроші міжнародної допомоги українським міністерствам відбирають консультантів і виконавців, де саме мовчать правила і чому · листопад 2026
 
 Усі три матеріали на одній сторінці: **https://nakoua.github.io/grey-zone/**
 
@@ -31,4 +31,4 @@
 
 ## In English
 
-Interactive graphics for «Сірі зони влади» («Grey Zones of Power»), a Ukrainian investigative series on how consultants and contractors for Ukrainian ministries are selected with international aid money, where exactly the rules fall silent, and why. The graphics with their data, the article texts, the covers and the texts of this repository are licensed CC BY 4.0: reuse is free with credit to the series and a link to the Galka article. The photograph of Serhii Derkach and the organisation logos in the deputy minister orbit map are excluded and belong to their owners (sources are credited below the map).
+Materials accompanying «Сірі зони влади» («Grey Zones of Power»), a Ukrainian investigative series on how consultants and contractors for Ukrainian ministries are selected with international aid money, where exactly the rules fall silent, and why · November 2026. The graphics with their data, the article texts, the covers and the texts of this repository are licensed CC BY 4.0: reuse is free with credit to the series and a link to the Galka article. The photograph of Serhii Derkach and the organisation logos in the deputy minister orbit map are excluded and belong to their owners (sources are credited below the map).
