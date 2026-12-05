@@ -121,6 +121,8 @@
   button.lg-item:hover { background: var(--note); border-color: var(--rule); }
   button.lg-item[aria-pressed="true"] { background: var(--note); border-color: var(--ink-2); color: var(--ink); font-weight: 600; }
   .credits { font-size: .72rem; line-height: 1.4; color: var(--ink-3); margin-top: 8px; padding: 0 4px; }
+.all-materials { font-size: .72rem; line-height: 1.4; margin-top: 8px; padding: 0 4px; }
+.all-materials a { color: var(--ink-2); text-underline-offset: 3px; }
 
   @media (max-width: 780px) {
     .orbit-wrap { display: block; }
@@ -337,6 +339,8 @@
 
   <div class="legend" id="legend"></div>
   <p class="credits">Фото Сергія Деркача: офіційний вебсайт міністерства. Логотипи організацій взято з їхніх вебсайтів і сторінок у фейсбуці.<br>Мінрозвитку — так ми всюди називаємо міністерство з кодом ЄДРПОУ 37472062, яке з 2023 року мало три офіційні назви.</p>
+  <p class="all-materials" id="all-materials" hidden><a href="../" target="_blank" rel="noopener">Переглянути всі матеріали →</a></p>
+  <script>(function () { var e = document.getElementById('all-materials'); try { if (window.self === window.top) e.hidden = false; } catch (x) {} })();</script>
 </div>
 
 <script>

@@ -52,6 +52,8 @@
   .lg--two { gap: 6px 28px; flex-wrap: wrap; }
   .notes { margin-top: 14px; }
   .notes p + p { margin-top: 6px; }
+.all-materials { margin-top: 14px; }
+.all-materials a { color: var(--neutral); text-underline-offset: 3px; }
   .seal { margin-top: 18px; font-family: var(--mono); font-size: 10.5px; color: var(--secondary); }
 
   @media (max-width: 560px) {
@@ -125,6 +127,8 @@
   <div class="below">
     <div class="legend" id="legend"></div>
     <div class="notes" id="notes"></div>
+    <p class="all-materials" id="all-materials" hidden><a href="../" target="_blank" rel="noopener">Переглянути всі матеріали →</a></p>
+    <script>(function () { var e = document.getElementById('all-materials'); try { if (window.self === window.top) e.hidden = false; } catch (x) {} })();</script>
   </div>
   <div class="seal" id="seal" hidden></div>
 </figure>
